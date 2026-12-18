@@ -1,0 +1,785 @@
+{
+  "experiment_closures": {
+    "NFR01": "S20_SCREEN_NEGATIVE_CLOSED",
+    "NFR02": "NO_MATERIAL_TASK_EFFECT_UNDER_DESIGN",
+    "NFR03A": "INVALID_CLOSED",
+    "NFR_QLOC": "EXPLORATORY_NO_GO",
+    "NFR_QMOD": "NO_MATERIAL_SIGNAL_UNDER_DESIGN"
+  },
+  "fixed_operator": {
+    "calls": 152,
+    "cross_session_repeats": 12,
+    "fp32_parity": "NOT_EVALUATED",
+    "historical_padding_invariance": "FAIL_PRESERVED_NOT_RECLASSIFIED",
+    "hook_native_checks": 760,
+    "operator_admission": "PASS_UNDER_FIXED_OPERATOR_S16",
+    "primary_sessions": [
+      {
+        "calls": 35,
+        "elapsed_seconds": 20.28266149997944,
+        "interval_mean_seconds": 0.1766103171427468,
+        "interval_sum_seconds": 6.181361099996138,
+        "noncall_overhead_seconds": 14.101300399983302,
+        "variant": "pretrained"
+      },
+      {
+        "calls": 35,
+        "elapsed_seconds": 183.35467960004462,
+        "interval_mean_seconds": 0.17990686285608848,
+        "interval_sum_seconds": 6.2967401999630965,
+        "noncall_overhead_seconds": 177.05793940008152,
+        "variant": "random101"
+      },
+      {
+        "calls": 35,
+        "elapsed_seconds": 186.24992440000642,
+        "interval_mean_seconds": 0.17616222571481818,
+        "interval_sum_seconds": 6.165677900018636,
+        "noncall_overhead_seconds": 180.08424649998778,
+        "variant": "random102"
+      },
+      {
+        "calls": 35,
+        "elapsed_seconds": 179.03400719998172,
+        "interval_mean_seconds": 0.18914810285703945,
+        "interval_sum_seconds": 6.6201835999963805,
+        "noncall_overhead_seconds": 172.41382359998534,
+        "variant": "random103"
+      }
+    ],
+    "sdpa_calls_verified": 4256,
+    "within_session_repeats": 8
+  },
+  "qloc": {
+    "historical_validation_products": 40,
+    "methods": {
+      "C00": {
+        "accuracy": 0.275,
+        "by_stratum": {
+          "B": {
+            "accuracy": 0.0,
+            "loss": 1.392410523967543,
+            "rank": 0.7745768386750352
+          },
+          "I": {
+            "accuracy": 0.55,
+            "loss": 1.3771931127240475,
+            "rank": 0.25478264076193813
+          }
+        },
+        "loss": 1.3848018183457953,
+        "rank": 0.5146797397184868
+      },
+      "C01": {
+        "accuracy": 0.275,
+        "by_stratum": {
+          "B": {
+            "accuracy": 0.55,
+            "loss": 1.2954449154994543,
+            "rank": 0.28269277898639483
+          },
+          "I": {
+            "accuracy": 0.0,
+            "loss": 1.4340290158659346,
+            "rank": 0.6483449350148942
+          }
+        },
+        "loss": 1.3647369656826944,
+        "rank": 0.46551885700064455
+      },
+      "C02": {
+        "accuracy": 0.35,
+        "by_stratum": {
+          "B": {
+            "accuracy": 0.45,
+            "loss": 1.2725043566476708,
+            "rank": 0.38238459995397645
+          },
+          "I": {
+            "accuracy": 0.25,
+            "loss": 1.4373206618056709,
+            "rank": 0.47496131973549194
+          }
+        },
+        "loss": 1.3549125092266707,
+        "rank": 0.4286729598447342
+      },
+      "C03": {
+        "accuracy": 0.325,
+        "by_stratum": {
+          "B": {
+            "accuracy": 0.4,
+            "loss": 1.3023431181611982,
+            "rank": 0.40731846238783886
+          },
+          "I": {
+            "accuracy": 0.25,
+            "loss": 1.4467852760790665,
+            "rank": 0.5253909473101204
+          }
+        },
+        "loss": 1.3745641971201323,
+        "rank": 0.46635470484897956
+      },
+      "C04": {
+        "accuracy": 0.45,
+        "by_stratum": {
+          "B": {
+            "accuracy": 0.55,
+            "loss": 1.2374527036484082,
+            "rank": 0.3703912279800371
+          },
+          "I": {
+            "accuracy": 0.35,
+            "loss": 1.3038059167988636,
+            "rank": 0.4253153345767129
+          }
+        },
+        "loss": 1.270629310223636,
+        "rank": 0.39785328127837494
+      },
+      "C05_101": {
+        "accuracy": 0.375,
+        "by_stratum": {
+          "B": {
+            "accuracy": 0.4,
+            "loss": 1.2964125636681607,
+            "rank": 0.40749076630562364
+          },
+          "I": {
+            "accuracy": 0.35,
+            "loss": 1.4587263743436598,
+            "rank": 0.4879736624293014
+          }
+        },
+        "loss": 1.3775694690059104,
+        "rank": 0.4477322143674625
+      },
+      "C05_102": {
+        "accuracy": 0.325,
+        "by_stratum": {
+          "B": {
+            "accuracy": 0.45,
+            "loss": 1.2266378888279643,
+            "rank": 0.3829798855497142
+          },
+          "I": {
+            "accuracy": 0.2,
+            "loss": 1.5466196802374896,
+            "rank": 0.5996037697755199
+          }
+        },
+        "loss": 1.386628784532727,
+        "rank": 0.49129182766261703
+      },
+      "C05_103": {
+        "accuracy": 0.25,
+        "by_stratum": {
+          "B": {
+            "accuracy": 0.35,
+            "loss": 1.283466303642137,
+            "rank": 0.4206027796706534
+          },
+          "I": {
+            "accuracy": 0.15,
+            "loss": 1.5248176937496585,
+            "rank": 0.5503846699704023
+          }
+        },
+        "loss": 1.4041419986958976,
+        "rank": 0.4854937248205278
+      },
+      "C06": {
+        "accuracy": 0.35,
+        "by_stratum": {
+          "B": {
+            "accuracy": 0.35,
+            "loss": 1.3175941478993407,
+            "rank": 0.483987765422106
+          },
+          "I": {
+            "accuracy": 0.35,
+            "loss": 1.4385880076181488,
+            "rank": 0.4641921799932539
+          }
+        },
+        "loss": 1.3780910777587447,
+        "rank": 0.47408997270767994
+      },
+      "Qwen": {
+        "accuracy": 0.4,
+        "by_stratum": {
+          "B": {
+            "accuracy": 0.5,
+            "loss": 1.2003416341167523,
+            "rank": 0.33372633885701686
+          },
+          "I": {
+            "accuracy": 0.3,
+            "loss": 1.4112327642788343,
+            "rank": 0.4881840342135731
+          }
+        },
+        "loss": 1.3057871991977934,
+        "rank": 0.410955186535295
+      }
+    },
+    "train_products": 120
+  },
+  "qmod": {
+    "class_counts": [
+      30,
+      31,
+      31,
+      36
+    ],
+    "heldout_products": 128,
+    "methods": {
+      "C00": {
+        "accuracy": 0.234375,
+        "by_stratum": {
+          "B": {
+            "accuracy": 0.234375,
+            "loss": 1.3829703262779898,
+            "rank": 0.5008338337069955
+          },
+          "I": {
+            "accuracy": 0.234375,
+            "loss": 1.3923608342820653,
+            "rank": 0.5008577383909188
+          }
+        },
+        "loss": 1.3876655802800277,
+        "rank": 0.5008457860489572
+      },
+      "C01": {
+        "accuracy": 0.2265625,
+        "by_stratum": {
+          "B": {
+            "accuracy": 0.21875,
+            "loss": 1.3843443727602998,
+            "rank": 0.47736402339273776
+          },
+          "I": {
+            "accuracy": 0.234375,
+            "loss": 1.3857381249715757,
+            "rank": 0.49236442433377264
+          }
+        },
+        "loss": 1.3850412488659378,
+        "rank": 0.48486422386325523
+      },
+      "C02": {
+        "accuracy": 0.2421875,
+        "by_stratum": {
+          "B": {
+            "accuracy": 0.140625,
+            "loss": 1.4442441956301764,
+            "rank": 0.5902490814967848
+          },
+          "I": {
+            "accuracy": 0.34375,
+            "loss": 1.3898088270177305,
+            "rank": 0.4779674988308759
+          }
+        },
+        "loss": 1.4170265113239533,
+        "rank": 0.5341082901638303
+      },
+      "C03": {
+        "accuracy": 0.21875,
+        "by_stratum": {
+          "B": {
+            "accuracy": 0.140625,
+            "loss": 1.4066003816472028,
+            "rank": 0.5710019343797985
+          },
+          "I": {
+            "accuracy": 0.296875,
+            "loss": 1.377655584352354,
+            "rank": 0.4619478076226806
+          }
+        },
+        "loss": 1.3921279829997784,
+        "rank": 0.5164748710012396
+      },
+      "C04": {
+        "accuracy": 0.265625,
+        "by_stratum": {
+          "B": {
+            "accuracy": 0.25,
+            "loss": 1.4086826499462193,
+            "rank": 0.49198428028655006
+          },
+          "I": {
+            "accuracy": 0.28125,
+            "loss": 1.4015915698311165,
+            "rank": 0.4610224070216229
+          }
+        },
+        "loss": 1.4051371098886678,
+        "rank": 0.47650334365408653
+      },
+      "C05_101": {
+        "accuracy": 0.28125,
+        "by_stratum": {
+          "B": {
+            "accuracy": 0.28125,
+            "loss": 1.3951064342646853,
+            "rank": 0.5237048231350844
+          },
+          "I": {
+            "accuracy": 0.28125,
+            "loss": 1.420874588705456,
+            "rank": 0.4849258465631616
+          }
+        },
+        "loss": 1.4079905114850706,
+        "rank": 0.5043153348491229
+      },
+      "C05_102": {
+        "accuracy": 0.234375,
+        "by_stratum": {
+          "B": {
+            "accuracy": 0.296875,
+            "loss": 1.4257246882174894,
+            "rank": 0.5241753834772221
+          },
+          "I": {
+            "accuracy": 0.171875,
+            "loss": 1.4484942337878448,
+            "rank": 0.5852518183134244
+          }
+        },
+        "loss": 1.4371094610026671,
+        "rank": 0.5547136008953232
+      },
+      "C05_103": {
+        "accuracy": 0.2421875,
+        "by_stratum": {
+          "B": {
+            "accuracy": 0.25,
+            "loss": 1.4198264318943652,
+            "rank": 0.5154478823265434
+          },
+          "I": {
+            "accuracy": 0.234375,
+            "loss": 1.427038743989822,
+            "rank": 0.5191967638406454
+          }
+        },
+        "loss": 1.4234325879420937,
+        "rank": 0.5173223230835944
+      },
+      "C06": {
+        "accuracy": 0.2109375,
+        "by_stratum": {
+          "B": {
+            "accuracy": 0.21875,
+            "loss": 1.4104480914578137,
+            "rank": 0.5350348542000121
+          },
+          "I": {
+            "accuracy": 0.203125,
+            "loss": 1.4192670731959658,
+            "rank": 0.5229871483342291
+          }
+        },
+        "loss": 1.4148575823268896,
+        "rank": 0.5290110012671205
+      },
+      "Qwen": {
+        "accuracy": 0.1796875,
+        "by_stratum": {
+          "B": {
+            "accuracy": 0.171875,
+            "loss": 1.4025445582051626,
+            "rank": 0.5303113069077656
+          },
+          "I": {
+            "accuracy": 0.1875,
+            "loss": 1.4483218605125483,
+            "rank": 0.5385575610922732
+          }
+        },
+        "loss": 1.4254332093588555,
+        "rank": 0.5344344340000193
+      }
+    },
+    "negative": {
+      "nll": {
+        "by_stratum": [
+          -0.02610371869751397,
+          -0.033528948224389954
+        ],
+        "lower975": -0.06056612803109822,
+        "point": -0.029816333460951965,
+        "upper_adjusted": 0.015532389595065095
+      },
+      "rank": {
+        "by_stratum": [
+          -0.05767083080727433,
+          -0.030622724000456444
+        ],
+        "lower975": -0.10158668302980536,
+        "point": -0.044146777403865384,
+        "upper_adjusted": 0.04057267768060899
+      }
+    },
+    "replay": {
+      "max_loss_diff": 6.209373815124763e-08,
+      "max_probability_diff": 3.079461491362068e-08,
+      "max_rank_diff": 0.0,
+      "status": "PASS",
+      "verdict": "NO_MATERIAL_SIGNAL_UNDER_DESIGN"
+    },
+    "routes": {
+      "R_CTX": {
+        "comparisons": {
+          "C00": {
+            "nll": {
+              "by_stratum": [
+                -0.019574231927172732,
+                -0.05596102623048281
+              ],
+              "lower975": -0.06918208801627045,
+              "point": -0.037767629078827775,
+              "upper_adjusted": 0.008583750429293775
+            },
+            "rank": {
+              "by_stratum": [
+                -0.02947747320077011,
+                -0.03769982270135427
+              ],
+              "lower975": -0.08094249734552901,
+              "point": -0.03358864795106219,
+              "upper_adjusted": 0.03624727208643391
+            }
+          },
+          "C01": {
+            "nll": {
+              "by_stratum": [
+                -0.01820018544486291,
+                -0.06258373554097248
+              ],
+              "lower975": -0.07187567736823033,
+              "point": -0.0403919604929177,
+              "upper_adjusted": 0.00605761825627317
+            },
+            "rank": {
+              "by_stratum": [
+                -0.05294728351502796,
+                -0.04619313675850045
+              ],
+              "lower975": -0.11619997445745142,
+              "point": -0.04957021013676421,
+              "upper_adjusted": 0.04870089441214647
+            }
+          },
+          "C02": {
+            "nll": {
+              "by_stratum": [
+                0.041699637425013626,
+                -0.05851303349481778
+              ],
+              "lower975": -0.04498971397374404,
+              "point": -0.008406698034902078,
+              "upper_adjusted": 0.04555024006863804
+            },
+            "rank": {
+              "by_stratum": [
+                0.059937774589019006,
+                -0.06059006226139717
+              ],
+              "lower975": -0.0626357668502617,
+              "point": -0.00032614383618908074,
+              "upper_adjusted": 0.09156682606629427
+            }
+          },
+          "C03": {
+            "nll": {
+              "by_stratum": [
+                0.004055823442039915,
+                -0.07066627616019433
+              ],
+              "lower975": -0.06844518356024178,
+              "point": -0.033305226359077206,
+              "upper_adjusted": 0.018535211457399302
+            },
+            "rank": {
+              "by_stratum": [
+                0.040690627472032836,
+                -0.0766097534695925
+              ],
+              "lower975": -0.08288382514294142,
+              "point": -0.017959562998779835,
+              "upper_adjusted": 0.07779004500824901
+            }
+          },
+          "C04": {
+            "nll": {
+              "by_stratum": [
+                0.006138091741056725,
+                -0.046730290681431745
+              ],
+              "lower975": -0.05855786382863447,
+              "point": -0.020296099470187512,
+              "upper_adjusted": 0.03614814932714252
+            },
+            "rank": {
+              "by_stratum": [
+                -0.038327026621215586,
+                -0.07753515407065022
+              ],
+              "lower975": -0.11452847645634862,
+              "point": -0.0579310903459329,
+              "upper_adjusted": 0.025538339167911317
+            }
+          },
+          "C05_101": {
+            "nll": {
+              "by_stratum": [
+                -0.007438123940477263,
+                -0.027447271807092184
+              ],
+              "lower975": -0.05986505721969513,
+              "point": -0.017442697873784725,
+              "upper_adjusted": 0.04513546252043254
+            },
+            "rank": {
+              "by_stratum": [
+                -0.006606483772681318,
+                -0.053631714529111515
+              ],
+              "lower975": -0.09707734162271603,
+              "point": -0.030119099150896417,
+              "upper_adjusted": 0.06862865592900795
+            }
+          },
+          "C05_102": {
+            "nll": {
+              "by_stratum": [
+                0.023180130012327008,
+                0.00017237327529655636
+              ],
+              "lower975": -0.030502997624713403,
+              "point": 0.011676251643811782,
+              "upper_adjusted": 0.07388266242408605
+            },
+            "rank": {
+              "by_stratum": [
+                -0.006135923430543554,
+                0.04669425722115124
+              ],
+              "lower975": -0.04534540287823878,
+              "point": 0.020279166895303843,
+              "upper_adjusted": 0.11707286662270013
+            }
+          },
+          "C05_103": {
+            "nll": {
+              "by_stratum": [
+                0.017281873689202667,
+                -0.02128311652272613
+              ],
+              "lower975": -0.04052443376550496,
+              "point": -0.002000621416761732,
+              "upper_adjusted": 0.054817556404634815
+            },
+            "rank": {
+              "by_stratum": [
+                -0.014863424581222268,
+                -0.019360797251627704
+              ],
+              "lower975": -0.07755599870069753,
+              "point": -0.017112110916424984,
+              "upper_adjusted": 0.0720298504579622
+            }
+          }
+        },
+        "falsified": true,
+        "pass": false,
+        "target": "Qwen"
+      },
+      "R_INPUT": {
+        "comparisons": {
+          "C00": {
+            "nll": {
+              "by_stratum": [
+                -0.025712323668229457,
+                -0.009230735549051062
+              ],
+              "lower975": -0.05387374983386399,
+              "point": -0.01747152960864026,
+              "upper_adjusted": 0.036213489838968146
+            },
+            "rank": {
+              "by_stratum": [
+                0.008849553420445477,
+                0.039835331369295957
+              ],
+              "lower975": -0.024650172971024502,
+              "point": 0.02434244239487072,
+              "upper_adjusted": 0.09659501767199688
+            }
+          },
+          "C01": {
+            "nll": {
+              "by_stratum": [
+                -0.024338277185919636,
+                -0.015853444859540742
+              ],
+              "lower975": -0.05612129021746501,
+              "point": -0.02009586102273019,
+              "upper_adjusted": 0.03303333764545012
+            },
+            "rank": {
+              "by_stratum": [
+                -0.014620256893812373,
+                0.031342017312149764
+              ],
+              "lower975": -0.05816751879377467,
+              "point": 0.008360880209168696,
+              "upper_adjusted": 0.10649319473416873
+            }
+          },
+          "C02": {
+            "nll": {
+              "by_stratum": [
+                0.0355615456839569,
+                -0.011782742813386031
+              ],
+              "lower975": -0.026288593141829096,
+              "point": 0.011889401435285434,
+              "upper_adjusted": 0.06819412489035309
+            },
+            "rank": {
+              "by_stratum": [
+                0.09826480121023459,
+                0.016945091809253042
+              ],
+              "lower975": -0.0013686357769931434,
+              "point": 0.05760494650974382,
+              "upper_adjusted": 0.14458024114482187
+            }
+          },
+          "C03": {
+            "nll": {
+              "by_stratum": [
+                -0.0020822682990168095,
+                -0.023935985478762575
+              ],
+              "lower975": -0.04894168105812893,
+              "point": -0.013009126888889692,
+              "upper_adjusted": 0.039982927765492525
+            },
+            "rank": {
+              "by_stratum": [
+                0.07901765409324843,
+                0.0009254006010577034
+              ],
+              "lower975": -0.018556574281544495,
+              "point": 0.03997152734715306,
+              "upper_adjusted": 0.12628825334671234
+            }
+          }
+        },
+        "falsified": true,
+        "pass": false,
+        "target": "C04"
+      }
+    },
+    "support_counts": [
+      0,
+      0,
+      0,
+      0,
+      128
+    ],
+    "train_products": 256,
+    "verdict": "NO_MATERIAL_SIGNAL_UNDER_DESIGN"
+  },
+  "schema": "nfr.public.aggregate.v1",
+  "scope": "Selected aggregate results from closed local records; not full experiment reproduction",
+  "shape_dependence": {
+    "context_components": 12288,
+    "erratum": "The SDPA backend was explicitly intervened on and MATH-only flags and 336 actual SDPA calls were verified. The intervention had a mixed effect and did not eliminate shape dependence; both unpadded shapes reproduced their historical activations exactly. The contribution of changing model precision remains untested; individual GPU kernels were not traced and causes outside SDPA were not isolated. Two fixed samples only.",
+    "initial_fraction": 0.3375651041666667,
+    "initial_violations": 4148,
+    "inputs": 2,
+    "limitations": "Two fixed inputs. No behavioral impact or universal invariance claim.",
+    "math_only": {
+      "batch_no_padding": 4109,
+      "batch_padding": 4038,
+      "historical_diagonal": 4296,
+      "padding_batch": 4155,
+      "padding_single": 4542
+    },
+    "min_contextual_cosine": 0.9999101473727939,
+    "original": {
+      "batch_no_padding": 4109,
+      "batch_padding": 4052,
+      "historical_diagonal": 4148,
+      "padding_batch": 3902,
+      "padding_single": 4372
+    },
+    "tolerance": {
+      "atol": 0.01,
+      "rtol": 0.01
+    }
+  },
+  "source_digests": {
+    "canonical_s16": {
+      "filename": "CANONICAL_S16_ADJUDICATION.json",
+      "sha256": "f9a4e99274be01809198ebf4af9c6e6f508acb49d6b218535eb1e44da79f6122"
+    },
+    "nfr01": {
+      "filename": "S20_CLOSURE.json",
+      "sha256": "248aa935769108c50300df8c6998ce3ad98062f179799ed817a447bf4a0d7461"
+    },
+    "nfr02": {
+      "filename": "CLOSURE.json",
+      "sha256": "4a91e7eba59544674405ea547cd9d136ffa9d09afe094d0cee2d5e01c3af913e"
+    },
+    "nfr03a": {
+      "filename": "CLOSURE.json",
+      "sha256": "376116dc96e86da34659e2c415f1f9ede3da3b8d1856a436e7ac4d5dc146927f"
+    },
+    "qloc_closure": {
+      "filename": "CLOSURE.json",
+      "sha256": "1b233b748c791be745587c02e925ee8e3caa8cec8be6a9af999a570a71f074c6"
+    },
+    "qloc_scores": {
+      "filename": "RESULTS_primary.json",
+      "sha256": "ca4d7009cc0260155ff72cd1c95d5f8d3a47cff5d789deebf3964a38bae22ebf"
+    },
+    "qmod_closure": {
+      "filename": "CLOSURE.json",
+      "sha256": "d7baf30bef1416fb26b997aac3c823243ca4dac7680ce145de93c474a8795e95"
+    },
+    "qmod_replay": {
+      "filename": "REPLAY.json",
+      "sha256": "48e0d7b16b837f5643a5ef7fa9bbde41744fb8f358a0c578db5fba6bb19e9868"
+    },
+    "qmod_scores": {
+      "filename": "SCORE.json",
+      "sha256": "1491ae767707df6b2d0d2887c99aa06c0cb55b8eb1a019ec40679df36fffda26"
+    },
+    "shape_factorial": {
+      "filename": "FACTORIAL_ADJUDICATION.json",
+      "sha256": "645fd49fee1ff105b1b1a47456b5fa107f1f9f60f70ca7518b02641970460a1e"
+    },
+    "shape_initial": {
+      "filename": "S16_FAILURE_ADJUDICATION.json",
+      "sha256": "4e5ce54b55f7c5c88fee9f604adc48b6e360a38fcca989f4479f78d31d18ae97"
+    },
+    "shape_math": {
+      "filename": "SDPA_ADJUDICATION.json",
+      "sha256": "9662ab197b0a5c38da2b8329b3d5d34b328e9dd4da43035acaabfeddc372c566"
+    },
+    "shape_math_erratum": {
+      "filename": "ADJUDICATION_ERRATUM.json",
+      "sha256": "e32320a24af1e0b384d227c63be61d445ac9bbc5f550891a58deddc0401005b2"
+    }
+  }
+}
